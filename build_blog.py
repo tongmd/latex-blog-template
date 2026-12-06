@@ -154,7 +154,13 @@ def generate_front_page():
       <p class="eyebrow">Your Name</p>
       <h1>LaTeX Blog Template</h1>
       <p class="hero-copy">A blog-style LaTeX template that compiles posts with GitHub Actions.</p>
-    </header>
+''')
+        if os.environ.get("GITHUB_REPOSITORY") == "tongmd/latex-blog-template":
+            fh.write(
+                '      <a class="template-link" href="https://github.com/tongmd/latex-blog-template">'
+                'Get the template on GitHub</a>\n'
+            )
+        fh.write('''    </header>
 
     <section class="manifesto" id="manifesto">
       <div class="manifesto-kicker">Manifesto</div>

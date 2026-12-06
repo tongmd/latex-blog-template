@@ -58,6 +58,26 @@ h1 {
   color: #444;
 }
 
+.template-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 0.4rem;
+  background: #344b80;
+  color: #fff;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.template-link:hover {
+  text-decoration: underline;
+}
+
+.template-link:focus-visible {
+  outline: 2px solid #344b80;
+  outline-offset: 3px;
+}
+
 .manifesto {
   display: grid;
   grid-template-columns: 6rem minmax(0, 1fr);
